@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+config/database.local.php
+*.log
+*.tmp
+*.bak
+*.sql.gz
+*.dump
+/receipts/*
+!/receipts/.htaccess
